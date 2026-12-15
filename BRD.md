@@ -66,7 +66,7 @@ The application includes:
 | FR-09 | Status Tracking | Authorized users can update issue status |
 | FR-10 | Comments | Authenticated users can add and view comments |
 | FR-11 | Dashboard | Display total, open, in-progress and closed issue counts |
-| FR-12 | Logout | Users can terminate their current login session |
+| FR-12 | Logout | Users can log out by clearing the authentication token and user details stored in the browser  |
 
 ## 6. User Roles and Permissions
 
